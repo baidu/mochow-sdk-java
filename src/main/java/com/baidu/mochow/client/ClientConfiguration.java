@@ -99,7 +99,7 @@ public class ClientConfiguration {
     private Credentials credentials = null;
 
     /**
-     * defalut io thread count
+     * default io thread count
      */
     private int ioThreadCount = Runtime.getRuntime().availableProcessors();
 

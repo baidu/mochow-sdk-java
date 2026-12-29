@@ -64,8 +64,8 @@ public class DefaultRetryPolicy implements RetryPolicy {
      * @see ClientConfiguration
      */
     public DefaultRetryPolicy(int maxErrorRetry, long maxDelayInMillis) {
-        checkArgument(maxErrorRetry >= 0, "maxErrorRetry should be a non-negative.");
-        checkArgument(maxDelayInMillis >= 0, "maxDelayInMillis should be a non-negative.");
+        checkArgument(maxErrorRetry >= 0, "maxErrorRetry should be a non-negative integer.");
+        checkArgument(maxDelayInMillis >= 0, "maxDelayInMillis should be a non-negative value.");
 
         this.maxErrorRetry = maxErrorRetry;
         this.maxDelayInMillis = maxDelayInMillis;
@@ -95,7 +95,7 @@ public class DefaultRetryPolicy implements RetryPolicy {
      * Returns the delay (in milliseconds) before next retry attempt. A negative value indicates that no more retries
      * should be made.
      *
-     * @param exception        the exception from the failed request, represented as an MochowClientException object.
+     * @param exception        the exception from the failed request, represented as a MochowClientException object.
      * @param retriesAttempted the number of times the current request has been attempted
      *         (not including the next attempt after the delay).
      * @return the delay (in milliseconds) before next retry attempt.A negative value indicates that no more retries

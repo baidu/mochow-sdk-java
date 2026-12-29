@@ -47,7 +47,7 @@ public class Main {
 
 目前Mochow SDK 支持用户使用如下功能:
 
-+ Databse 操作
++ Database 操作
 + Table 操作
 + Alias 操作
 + Index 操作
