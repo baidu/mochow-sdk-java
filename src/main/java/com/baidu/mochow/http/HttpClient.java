@@ -315,7 +315,7 @@ public class HttpClient {
      * @param exception   The client/service exception from the failed request.
      * @param attempt     The number of times the current request has been attempted.
      * @param retryPolicy The retryPolicy being used.
-     * @return The deley time before next retry.
+     * @return The delay time before next retry.
      */
     protected long getDelayBeforeNextRetryInMillis(HttpRequestBase method, MochowClientException exception, int attempt,
                                                    RetryPolicy retryPolicy) {

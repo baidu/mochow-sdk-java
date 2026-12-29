@@ -480,7 +480,7 @@ public class MochowExample {
     public void multiVectorSearch() throws MochowClientException, InterruptedException {
         List<SingleVectorSearchRequestInterface> requests = new ArrayList<>();
 
-        // in real world senario, you should use vectors in different columns
+        // in real world scenario, you should use vectors in different columns
         requests.add(
             VectorTopkSearchRequest.builder(
                 "vector", new FloatVector(Arrays.asList(1F, 0.21F, 0.213F, 0F)), 10
